@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍽️ Saveurs de Djibouti - Restaurant Authentique</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🍽️ Saveurs de Djibouti</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#menus" class="nav-link">Menus</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION AVEC VIDEO -->
+    <section id="accueil" class="hero">
+        <iframe class="hero-video" src="https://www.youtube.com/embed/K50n_IRvYjE?autoplay=1&mute=1&loop=1&playlist=K50n_IRvYjE" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">🍽️ Saveurs de Djibouti</h1>
+            <p class="hero-subtitle">Découvrez l'Authenticité de la Cuisine Djiboutienne</p>
+            <a href="#menus" class="hero-btn">Explorez Nos Menus</a>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Bienvenue chez Nous</h2>
+                    <p>
+                        Depuis 2010, nous vous proposons les meilleures spécialités culinaires de Djibouti. 
+                        Notre restaurant honore les traditions gastronomiques djiboutiennes en utilisant 
+                        les ingrédients les plus frais et authentiques.
+                    </p>
+                    <p>
+                        Chaque plat est préparé avec passion par nos chefs expérimentés qui mettent 
+                        en avant les saveurs riches et l'héritage culinaire de notre belle région.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>14+</h3>
+                            <p>Années d'Expérience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10K+</h3>
+                            <p>Clients Satisfaits</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Plats Authentiques</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Restaurant Djibouti">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENUS SECTION -->
+    <section id="menus" class="menus">
+        <div class="container">
+            <h2 class="section-title">Nos Menus Spécialisés</h2>
+            <p class="section-subtitle">Savourez la richesse de notre cuisine djiboutienne</p>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="menu1">Menu Traditionnel</button>
+                <button class="tab-btn" data-tab="menu2">Menu Poisson</button>
+                <button class="tab-btn" data-tab="menu3">Menu Viande</button>
+                <button class="tab-btn" data-tab="menu4">Menu Végétarien</button>
+            </div>
+
+            <!-- MENU 1: TRADITIONNEL -->
+            <div id="menu1" class="menu-content active">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-icon">🥘</div>
+                        <h3>Fata</h3>
+                        <p class="menu-desc">Ragoût traditionnel de viande et légumes avec riz</p>
+                        <p class="menu-price">1500 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍲</div>
+                        <h3>Calaloo</h3>
+                        <p class="menu-desc">Soupe riche de feuilles de chou avec lait de coco</p>
+                        <p class="menu-price">1200 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥗</div>
+                        <h3>Salsa</h3>
+                        <p class="menu-desc">Salade fraîche avec légumes croquants et sauce épicée</p>
+                        <p class="menu-price">900 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍯</div>
+                        <h3>Maraq</h3>
+                        <p class="menu-desc">Bouillon savoureux aux herbes aromatiques djiboutiennes</p>
+                        <p class="menu-price">1100 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥙</div>
+                        <h3>Muhammarah</h3>
+                        <p class="menu-desc">Pâte de poivrons rouges et pignons, pain grillé</p>
+                        <p class="menu-price">1000 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍚</div>
+                        <h3>Riz Spécial</h3>
+                        <p class="menu-desc">Riz pilaf avec épices dorées et fruits secs</p>
+                        <p class="menu-price">1300 DJF</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MENU 2: POISSON -->
+            <div id="menu2" class="menu-content">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-icon">🐟</div>
+                        <h3>Poisson Grillé</h3>
+                        <p class="menu-desc">Poisson frais du marché grillé avec citron et épices</p>
+                        <p class="menu-price">2000 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🦐</div>
+                        <h3>Crevettes Épicées</h3>
+                        <p class="menu-desc">Crevettes sautées aux épices chaudes et sauce piment</p>
+                        <p class="menu-price">2200 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍤</div>
+                        <h3>Cagoule de Mer</h3>
+                        <p class="menu-desc">Mélange de fruits de mer en sauce crémeuse</p>
+                        <p class="menu-price">2500 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🐙</div>
+                        <h3>Poulpe à la Djiboutienne</h3>
+                        <p class="menu-desc">Poulpe tendre braisé avec sauce aux tomates et ail</p>
+                        <p class="menu-price">2300 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🎣</div>
+                        <h3>Brochette de Poisson</h3>
+                        <p class="menu-desc">Brochettes de filet de poisson marinées et grillées</p>
+                        <p class="menu-price">1800 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥄</div>
+                        <h3>Soupe de Poisson</h3>
+                        <p class="menu-desc">Soupe riche aux fruits de mer et herbes fraîches</p>
+                        <p class="menu-price">1600 DJF</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MENU 3: VIANDE -->
+            <div id="menu3" class="menu-content">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-icon">🍖</div>
+                        <h3>Viande Grillée</h3>
+                        <p class="menu-desc">Viande Premium grillée à la perfection avec épices</p>
+                        <p class="menu-price">2200 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍗</div>
+                        <h3>Poulet Rôti</h3>
+                        <p class="menu-desc">Poulet fermier rôti avec sauce aux épices</p>
+                        <p class="menu-price">1700 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥩</div>
+                        <h3>Ragoût de Mouton</h3>
+                        <p class="menu-desc">Mouton tendre braisé avec légumes et herbes</p>
+                        <p class="menu-price">2000 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍢</div>
+                        <h3>Brochette Mixte</h3>
+                        <p class="menu-desc">Assortiment de viandes grillées sur brochettes</p>
+                        <p class="menu-price">2100 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🌶️</div>
+                        <h3>Viande Épicée</h3>
+                        <p class="menu-desc">Viande sautée avec piments et herbes aromatiques</p>
+                        <p class="menu-price">1900 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🍲</div>
+                        <h3>Yetisir</h3>
+                        <p class="menu-desc">Ragoût traditionnel djiboutien avec viande tendre</p>
+                        <p class="menu-price">1800 DJF</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MENU 4: VÉGÉTARIEN -->
+            <div id="menu4" class="menu-content">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-icon">🥦</div>
+                        <h3>Légumes Grillés</h3>
+                        <p class="menu-desc">Assortiment de légumes de saison grillés</p>
+                        <p class="menu-price">1100 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥕</div>
+                        <h3>Carottes Mijoté</h3>
+                        <p class="menu-desc">Carottes tendres en sauce crémeuse épicée</p>
+                        <p class="menu-price">900 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🌽</div>
+                        <h3>Maïs et Courge</h3>
+                        <p class="menu-desc">Maïs frais et courge rôtie avec herbes</p>
+                        <p class="menu-price">950 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥔</div>
+                        <h3>Patates Douces</h3>
+                        <p class="menu-desc">Patates douces rôties avec épices doces</p>
+                        <p class="menu-price">850 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🫘</div>
+                        <h3>Haricots Mijoté</h3>
+                        <p class="menu-desc">Haricots rouges cuits à la sauce tomate épicée</p>
+                        <p class="menu-price">1000 DJF</p>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-icon">🥗</div>
+                        <h3>Salade Plantain</h3>
+                        <p class="menu-desc">Plantain cuit avec légumes et sauce cacahuète</p>
+                        <p class="menu-price">1200 DJF</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section id="galerie" class="galerie">
+        <div class="container">
+            <h2 class="section-title">Galerie Photos</h2>
+            <p class="section-subtitle">Découvrez nos plats en images</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 1">
+                    <div class="gallery-overlay">
+                        <h3>Fata Traditionnel</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 2">
+                    <div class="gallery-overlay">
+                        <h3>Poisson Grillé</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 3">
+                    <div class="gallery-overlay">
+                        <h3>Brochettes Mixtes</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 4">
+                    <div class="gallery-overlay">
+                        <h3>Crevettes Épicées</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 5">
+                    <div class="gallery-overlay">
+                        <h3>Ragoût de Mouton</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Plat 6">
+                    <div class="gallery-overlay">
+                        <h3>Légumes Grillés</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT ET RÉSERVATION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Nous Contacter</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Adresse</h3>
+                        <p>123 Avenue de la République<br>Djibouti</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Téléphone</h3>
+                        <p>+253 21 35 00 00<br>+253 77 00 00 00</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <h3>Horaires</h3>
+                        <p>Lun-Ven: 11h00 - 23h00<br>Sam-Dim: 12h00 - 00h00</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>info@saveursdjibouti.dj<br>reservations@saveursdjibouti.dj</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Votre Nom" required>
+                        <input type="email" placeholder="Votre Email" required>
+                        <input type="tel" placeholder="Votre Téléphone" required>
+                        <input type="date" required>
+                        <select required>
+                            <option value="">Nombre de Personnes</option>
+                            <option value="1">1 personne</option>
+                            <option value="2">2 personnes</option>
+                            <option value="4">4 personnes</option>
+                            <option value="6">6 personnes</option>
+                            <option value="8+">8+ personnes</option>
+                        </select>
+                        <textarea placeholder="Message (Optionnel)" rows="4"></textarea>
+                        <button type="submit" class="btn-submit">Réserver une Table</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🍽️ Saveurs de Djibouti</h4>
+                    <p>Savourez l'authenticité de notre cuisine traditionnelle djiboutienne.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#menus">Menus</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <p>Lun-Ven: 11h00 - 23h00<br>Sam-Dim: 12h00 - 00h00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Saveurs de Djibouti. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
